@@ -1,0 +1,24 @@
+# NewsBlog - Modern Blog & News Website
+# Node.js Project Requirements
+
+# Runtime Requirements:
+# - Node.js version 18.0 or higher
+# - npm (comes with Node.js)
+
+# To install dependencies:
+# npm install
+
+# To run development server:
+# npm run dev
+
+# Project Dependencies (automatically installed via package.json):
+# - Next.js 16.0.7
+# - React 19.2.0
+# - TypeScript 5.x
+# - Tailwind CSS 4.x
+# - ESLint
+
+# For production deployment:
+# - Node.js hosting platform (Vercel, Netlify, Railway, etc.)
+
+# Environment Variables: None required for basic functionality

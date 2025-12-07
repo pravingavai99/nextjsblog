@@ -1,0 +1,60 @@
+[
+  {
+    "id": "about",
+    "title": "About Us",
+    "slug": "about",
+    "content": {
+      "hero": {
+        "title": "About Us",
+        "subtitle": "Your premier destination for insightful news, engaging stories, and thought-provoking content. We're passionate about bringing you the latest updates in a clean, modern, and user-friendly format."
+      },
+      "mission": {
+        "title": "Our Mission",
+        "content": "To deliver accurate, timely, and engaging news content that informs, educates, and inspires our readers. We believe in the power of storytelling to create meaningful connections and drive positive change."
+      },
+      "values": {
+        "title": "Our Values",
+        "content": "Integrity, accuracy, and transparency guide everything we do. We're committed to providing reliable information while maintaining the highest standards of journalistic ethics and professional excellence."
+      },
+      "features": [
+        {
+          "title": "Quality Content",
+          "content": "Carefully crafted articles and stories that provide real value to our readers."
+        },
+        {
+          "title": "Timely Updates",
+          "content": "Stay informed with the latest news and developments as they happen."
+        },
+        {
+          "title": "Live Editing",
+          "content": "A platform where readers can engage, discuss, and share their perspectives."
+        }
+      ]
+    },
+    "published": true,
+    "createdAt": "2025-12-06T19:11:34.790Z",
+    "updatedAt": "2025-12-07T00:33:21.668Z"
+  },
+  {
+    "id": "contact",
+    "title": "Contact Us",
+    "slug": "contact",
+    "content": {
+      "hero": {
+        "title": "Get In Touch",
+        "subtitle": "We'd love to hear from you! Whether you have a question, suggestion, or just want to say hello, don't hesitate to reach out. Your feedback helps us improve."
+      },
+      "contactInfo": {
+        "email": [
+          "contact@newsblog.com",
+          "support@newsblog.com"
+        ],
+        "phone": "+1 (555) 123-4567",
+        "address": "123 News Street, Media City, MC 12345"
+      }
+    },
+    "published": true,
+    "createdAt": "2025-12-06T19:11:34.790Z",
+    "updatedAt": "2025-12-06T19:11:34.790Z"
+  }
+]

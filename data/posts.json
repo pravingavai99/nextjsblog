@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Post title - Updated",
+    "content": "Updated: News content simple type formatting",
+    "author": "Pravin",
+    "excerpt": "excerpt of news -updated",
+    "published": true,
+    "id": "652222ca-f64b-4f78-9806-9cccaa652b20",
+    "createdAt": "2025-12-06T19:11:34.790Z",
+    "updatedAt": "2025-12-07T00:07:38.638Z"
+  }
+]
